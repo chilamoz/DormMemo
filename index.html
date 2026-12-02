@@ -1,0 +1,64 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <meta name="theme-color" content="#f4ead8" />
+  <title>四号寝 · 宿舍状态墙</title>
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+  <main class="app-shell">
+    <header class="topbar">
+      <a class="brand" href="#" aria-label="四号寝主页"><span class="brand-mark">4</span><span><b>四号寝</b><small>ROOMMATES · EST. 2025</small></span></a>
+      <div class="top-meta"><span class="weather"><span>☀</span> 晴 · 23°C</span><span class="live-dot"></span><span>寝室在线 <b>4</b> 人</span><button class="icon-btn" id="settingsBtn" aria-label="编辑寝室">⚙</button></div>
+    </header>
+
+    <section class="intro-row"><div><p class="eyebrow">HOME IS WHERE WE REST</p><h1>今天，寝室也有好好生活。</h1><p class="subhead">点一点床位、桌子或窗户，看看大家最近的日常。</p></div><div class="date-chip"><span class="sun-icon">✳</span><span><b id="todayDate">12月01日 周一</b><small>晚风刚刚好</small></span></div></section>
+
+    <section class="room-layout">
+      <div class="scene-card">
+        <div class="scene-topline"><span class="scene-label"><i></i> OUR LITTLE ROOM</span><span class="scene-hint">✦ 点击房间里的物件探索</span></div>
+        <div class="room-stage" id="roomStage">
+          <img class="room-art" src="public/dorm-room.jpg" alt="温暖的像素风四人宿舍，摆着三张上下铺、书桌和窗户" />
+          <button class="hotspot bed bed-a" data-action="resident" data-id="1" aria-label="查看林小满的床位"><span class="spot-tag">01 · 小满</span><span class="spot-pulse"></span></button>
+          <button class="hotspot bed bed-b" data-action="resident" data-id="2" aria-label="查看周予安的床位"><span class="spot-tag">02 · 予安</span><span class="spot-pulse"></span></button>
+          <button class="hotspot bed bed-c" data-action="resident" data-id="3" aria-label="查看陈嘉树的床位"><span class="spot-tag">03 · 嘉树</span><span class="spot-pulse"></span></button>
+          <button class="hotspot bed bed-d" data-action="resident" data-id="4" aria-label="查看许知夏的床位"><span class="spot-tag">04 · 知夏</span><span class="spot-pulse"></span></button>
+          <button class="hotspot desk" data-action="notes" aria-label="在桌子上写便签"><span class="spot-tag">写一张便签</span><span class="desk-emoji">✎</span></button>
+          <button class="hotspot window" data-action="chores" aria-label="查看本周打扫安排"><span class="spot-tag">本周值日</span><span class="window-emoji">✦</span></button>
+          <div class="room-caption"><span class="caption-icon">⌂</span><span>四个人的小小星球</span><span class="caption-divider"></span><span>302 宿舍</span></div>
+        </div>
+        <div class="scene-footer"><span><b>✦</b> 日常在这里慢慢发生</span><span>床位 · 状态　　桌面 · 便签　　窗边 · 值日</span></div>
+      </div>
+
+      <aside class="side-column">
+        <section class="quick-card card-paper">
+          <div class="card-heading"><div><p class="eyebrow">RIGHT NOW</p><h2>此刻在寝室</h2></div><span class="mini-spark">✳</span></div>
+          <div class="resident-list" id="residentList"></div>
+          <button class="text-button" data-action="allResidents">认识一下大家 <span>→</span></button>
+        </section>
+        <section class="note-card">
+          <div class="note-head"><span class="eyebrow">LITTLE NOTES</span><button data-action="notes" class="plus-btn" aria-label="添加便签">＋</button></div>
+          <div class="note-preview" id="notePreview"></div>
+          <button class="note-link" data-action="notes">去桌上看看 <span>↗</span></button>
+          <span class="tape"></span>
+        </section>
+        <section class="chores-mini card-paper">
+          <div class="card-heading"><div><p class="eyebrow">THIS WEEK</p><h2>值日小队</h2></div><span class="broom">🧹</span></div>
+          <div class="duty-person"><span class="avatar small-avatar">🌱</span><span><b>林小满</b><small>本周值日生 · 周一—周日</small></span><span class="duty-arrow">→</span></div>
+          <div class="progress-line"><span id="miniProgress"></span></div>
+          <button class="text-button" data-action="chores">看看打扫进度 <span>→</span></button>
+        </section>
+        <footer class="side-foot">MADE WITH ☕ & A LITTLE PIXEL MAGIC</footer>
+      </aside>
+    </section>
+    <div class="bottom-note"><span>✿</span> 不用很完美，有彼此就很好。</div>
+  </main>
+
+  <div class="scrim" id="scrim"></div>
+  <aside class="drawer" id="drawer" aria-live="polite" aria-label="宿舍详情"><div id="drawerContent"></div></aside>
+  <div class="toast" id="toast"></div>
+  <script src="app.js"></script>
+</body>
+</html>
