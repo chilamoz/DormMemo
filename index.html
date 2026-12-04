@@ -5,7 +5,7 @@
   <meta name="viewport" content="width=device-width, initial-scale=1" />
   <meta name="theme-color" content="#f4ead8" />
   <title>四号寝 · 宿舍状态墙</title>
-  <link rel="stylesheet" href="style.css?v=20261206" />
+  <link rel="stylesheet" href="style.css?v=20261207" />
 </head>
 <body>
   <main class="app-shell">
@@ -24,6 +24,9 @@
           <img class="room-art" src="public/dorm-room.jpg" alt="温暖的像素风四人宿舍，摆着三张上下铺、书桌和窗户" />
           <div class="bed-hotspots" id="bedHotspots"></div>
           <button class="hotspot desk" data-action="notes" aria-label="在桌子上写便签"><span class="spot-tag">写一张便签</span><span class="desk-emoji">✎</span></button>
+          <button class="hotspot scene-spot wall-art-top" data-action="memories" aria-label="打开回忆墙：左上角的画"><span class="spot-tag">回忆墙</span></button>
+          <button class="hotspot scene-spot wall-art-lower" data-action="calendar" aria-label="打开日历：床侧的画"><span class="spot-tag">宿舍日历</span></button>
+          <button class="hotspot scene-spot plant-spot" data-action="pet" aria-label="打开共同养护：桌上的绿植"><span class="spot-tag">一起照顾小伙伴</span></button>
           <button class="hotspot window" data-action="chores" aria-label="查看本周打扫安排"><span class="spot-tag">本周值日</span><span class="window-emoji">✦</span></button>
           <div class="room-caption"><span class="caption-icon">⌂</span><span>我们的小小星球</span><span class="caption-divider"></span><span id="roomCaptionName">302 宿舍</span></div>
         </div>
@@ -57,6 +60,6 @@
   <div class="scrim" id="scrim"></div>
   <aside class="drawer" id="drawer" aria-live="polite" aria-label="宿舍详情"><div id="drawerContent"></div></aside>
   <div class="toast" id="toast"></div>
-  <script src="app.js?v=20261206"></script>
+  <script src="app.js?v=20261207"></script>
 </body>
 </html>
