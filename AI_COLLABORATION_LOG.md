@@ -1,4 +1,4 @@
-# AI 协作日志 | AI Collaboration Log
+# DormMemo · AI 协作日志 | AI Collaboration Log
 
 本日志按项目实际协作过程整理。下列提示词是对真实需求的摘要转述，不是逐字聊天记录；日期以可确认的项目阶段为准。没有记录到的用户测试结果不作推测。
 
