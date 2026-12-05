@@ -1,8 +1,8 @@
-# 室友的小屋 | Roommates' Pixel Dorm
+# DormMemo | 像素宿舍状态墙
 
-一个把宿舍日常放进像素房间的轻量网页。打开页面就能看到房间；点击床位、桌面、墙画、窗户和绿植，即可进入相应内容。无需安装 App。
+DormMemo 是一个把宿舍日常放进像素房间的轻量网页。打开页面就能看到房间；点击床位、桌面、墙画、窗户和绿植，即可进入相应内容。无需安装 App。
 
-A lightweight web app that turns dorm life into an interactive pixel-art room. Open the page and click beds, the desk, wall pictures, the window, or the plant to explore. No app installation required.
+DormMemo is a lightweight web app that turns dorm life into an interactive pixel-art room. Open the page and click beds, the desk, wall pictures, the window, or the plant to explore. No app installation required.
 
 ## 可运行作品 | Live Demo
 
