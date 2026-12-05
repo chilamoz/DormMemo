@@ -55,12 +55,3 @@ This log summarizes the actual collaboration on the project. Prompts below are p
 - **状态 / Status:** 改进已发布至公开网页；请两位用户回访，记录实际验证结果。
 
 The two roommates' feedback was relayed by the maker on 2026-12-06. Their exact test dates were not recorded. The original comments are preserved above. Artwork was refined in response to User 1; opt-in browser notifications were added in response to User 2. Since this version does not use a Web Push service, notifications work only while the site is open and connected. The changes are published on the live site; record follow-up results after the users retest.
-
-## 参赛证据建议 | Evidence for Submission
-
-- 保存项目从需求到实现的 AI 对话片段，至少覆盖三轮有效迭代；提交前核对内容与真实过程一致。
-- 录制不超过 1 分钟的产品演示；若平台允许，可额外备份一份作为网络故障备用。
-- 展示主房间、室友介绍、便签与共同养护流程；共享数据演示前确认没有出现私密资料或连接口令。
-- Keep excerpts of the actual AI collaboration covering at least three meaningful iterations; verify they match the real process before submitting.
-- Record a product demo no longer than one minute; if allowed, keep a backup copy for network issues.
-- Show the room, a roommate profile, a note, and shared care. Check that no private information or room passcode is visible.
