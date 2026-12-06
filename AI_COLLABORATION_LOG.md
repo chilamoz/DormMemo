@@ -7,7 +7,7 @@ This log summarizes the actual collaboration on the project. Prompts below are p
 ## 参与方式 | Roles
 
 - **创作者 / Maker:** 选择宿舍场景，描述真实需求和视觉方向，判断轻量与个性之间的取舍，提出修改并决定发布。
-- **AI 协作者 / AI collaborator:** OpenAI Codex; helped translate natural-language requirements into UI, interactions, state handling, and implementation changes.
+- **AI 协作者 / AI collaborators:** OpenAI Codex helped translate natural-language requirements into UI, interactions, state handling, and implementation changes. Doubao generated the pixel-art dorm scene image used as the room visual asset.
 - **模型名称 / Model name:** Codex（GPT-6） / Codex (GPT-6).
 
 ## 第 1 轮：定义宿舍像素状态墙 | Round 1: Define the Pixel Dorm
@@ -15,7 +15,7 @@ This log summarizes the actual collaboration on the project. Prompts below are p
 - **需求摘要 / Prompt summary:** 把宿舍日常做成网页像素房间；点击床位看状态与个人介绍，点击桌子写便签，点击窗户看值日；打开内容时保留房间背景。
 - **AI 处理 / AI contribution:** 将交互映射为房间热点与独立抽屉页面，整理床位、便签、值日和资料等首批核心功能。
 - **问题与判断 / Issue and decision:** 产品不做聊天室或匿名社区。创作者选择异步公告板和状态墙，让室友不必同时在线也能查看信息。
-- **结果 / Outcome:** 形成可点击的像素宿舍原型方向和核心信息结构。
+- **素材与结果 / Asset and outcome:** 创作者使用豆包生成宿舍像素场景图，并将其作为网页房间视觉素材；Codex 协助实现可点击的像素宿舍原型和核心信息结构。 / The maker used Doubao to generate the pixel-art dorm scene and used it as the room visual asset; Codex helped implement the clickable room and core structure.
 
 ## 第 2 轮：把反馈变成宿舍功能 | Round 2: Turn Requests into Dorm Features
 
@@ -55,3 +55,12 @@ This log summarizes the actual collaboration on the project. Prompts below are p
 - **状态 / Status:** 改进已发布至公开网页；请两位用户回访，记录实际验证结果。
 
 The two roommates' feedback was relayed by the maker on 2026-12-06. Their exact test dates were not recorded. The original comments are preserved above. Artwork was refined in response to User 1; opt-in browser notifications were added in response to User 2. Since this version does not use a Web Push service, notifications work only while the site is open and connected. The changes are published on the live site; record follow-up results after the users retest.
+
+## 参赛证据建议 | Evidence for Submission
+
+- 保存项目从需求到实现的 AI 对话片段，至少覆盖三轮有效迭代；提交前核对内容与真实过程一致。
+- 录制不超过 1 分钟的产品演示；若平台允许，可额外备份一份作为网络故障备用。
+- 展示主房间、室友介绍、便签与共同养护流程；共享数据演示前确认没有出现私密资料或连接口令。
+- Keep excerpts of the actual AI collaboration covering at least three meaningful iterations; verify they match the real process before submitting.
+- Record a product demo no longer than one minute; if allowed, keep a backup copy for network issues.
+- Show the room, a roommate profile, a note, and shared care. Check that no private information or room passcode is visible.
