@@ -57,7 +57,6 @@ The following feedback came from two real users (received on 2026-12-06; exact t
 - AI 编程工具 / AI coding tool: OpenAI Codex
 - 模型 / Model: Codex（GPT-6） / Codex (GPT-6)
 - 人工参与 / Human contribution: 需求选择、产品取舍、反馈判断、验收与发布由创作者完成 / The maker chose requirements, made product decisions, interpreted feedback, reviewed, and published the work.
-- 图片与素材 / Images and assets: 提交前请确认宿舍场景图及所有展示素材具有公开展示权限；不要公开真实室友的私人信息。 / Before submission, confirm permission to publicly display the room artwork and other assets; do not publish roommates' private information.
 
 ## 技术 | Built With
 
