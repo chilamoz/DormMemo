@@ -52,7 +52,7 @@ The following feedback came from two real users (received on 2026-12-06; exact t
 | 用户 1 / User 1 | “这个网页用着很方便，就算不在宿舍也能看到舍友状态，氛围特别温馨，像我们共同的小家。可以一起记录养植物、小猫的点滴，保存宿舍的难忘瞬间。希望能优化一下小猫和植物的形象，会更精致。” / “The site is convenient: I can check roommates’ status even when away, and it feels warm, like our shared home. We can record moments with the plant and cat and save dorm memories. I hope the cat and plant artwork can be refined.” | 已重绘小猫并细化植物成长阶段的像素图，增加叶片、花朵、花盆和猫咪面部细节。 / Refined the cat and plant-stage pixel artwork, adding leaf, flower, pot, and facial details. |
 | 用户 2 / User 2 | “这个线上宿舍页面真的很有想法！平时不用反复在宿舍群里问谁在不在、要不要安静，随手就能看大家的状态，还能写便签、登记值日，回忆墙还能存宿舍合照。但是没有消息提醒，别人留了便签、更新了状态，不会通知到我，很容易错过留言。” / “The online dorm is a thoughtful idea. I can check everyone’s status without repeatedly asking in the group chat, leave notes, track chores, and save group photos. But without notifications for notes or status changes, it is easy to miss updates.” | 增加自愿开启的浏览器通知：共享数据连接时，网页保持打开即可收到新便签、回复和状态更新提醒。网页关闭时不提供推送。 / Added opt-in browser notifications for new notes, replies, and status changes while shared sync is connected and the site remains open. Notifications are not pushed while the site is closed. |
 
-改进已发布至公开网页；回访确认结果待填写。 / Changes are published on the live site; follow-up validation is still pending.
+改进已发布至公开网页。 / Changes are published on the live site.
 
 ## AI 工具与创作者说明 | Tools and Credits
 
