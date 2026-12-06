@@ -43,7 +43,7 @@ DormMemo is a lightweight web app that turns dorm life into an interactive pixel
 
 ## 用户反馈与改进 | User Feedback and Changes
 
-以下为两位真实体验者提供的反馈（2026-12-06 收到；实际体验日期未单独提供）。原话保留中文，英文为翻译。
+以下为两位真实体验者提供的反馈（2026-12-06 收到）。原话保留中文，英文为翻译。
 
 The following feedback came from two real users (received on 2026-12-06; exact test dates were not provided). Original Chinese comments are preserved, with English translations.
 
