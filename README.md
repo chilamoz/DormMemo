@@ -60,7 +60,7 @@ The following feedback came from two real users (received on 2026-12-06; exact t
 - AI 图像生成工具 / AI image-generation tool: 豆包（生成宿舍像素场景图） / Doubao (generated the pixel-art dorm scene)
 - 模型 / Model: Codex（GPT-6） / Codex (GPT-6)
 - 人工参与 / Human contribution: 需求选择、产品取舍、反馈判断、验收与发布由创作者完成 / The maker chose requirements, made product decisions, interpreted feedback, reviewed, and published the work.
-- 图片与素材 / Images and assets: 宿舍像素场景图由豆包生成；提交前请确认该素材可公开展示，并确认其他素材具有相应权限；不要公开真实室友的私人信息。 / The pixel-art dorm scene was generated with Doubao. Confirm it and all other assets may be publicly displayed before submission; do not publish roommates' private information.
+- 图片与素材 / Images and assets: 宿舍像素场景图由豆包生成。 / The pixel-art dorm scene was generated with Doubao. 
 
 ## 技术 | Built With
 
